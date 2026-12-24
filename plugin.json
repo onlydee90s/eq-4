@@ -1,0 +1,47 @@
+{
+  "author": "Underdog",
+  "category": "Effect",
+  "description": "EQ-4: simple 4-band parametric equalizer (Low-Shelf, 2x Mid Bell, High-Shelf + 24 dB/oct HPF) in a comic pop-art MAG-style skin. Everything on one page: big Gain/Freq/Q knobs and On/Off per band, HPF and Output on the right. Zero latency, low CPU. Presets: Flat, Vocal, Drum Bus, Bass Clean, Air, Comic POW.",
+  "file32": "VST/eq-4-arm32.so",
+  "file64": "VST/eq-4-arm64.so",
+  "format": "vst2",
+  "kind": "effect",
+  "knobs": [
+    {
+      "label": "Low Gain",
+      "parameter": 6
+    },
+    {
+      "label": "Mid Gain",
+      "parameter": 14
+    },
+    {
+      "label": "Hi Gain",
+      "parameter": 18
+    }
+  ],
+  "license": "MIT",
+  "manufacturer": "Underdog",
+  "name": "EQ-4",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "sdk-version": "1.2",
+  "shiftKnobs": [
+    {
+      "label": "HPF",
+      "parameter": 3
+    },
+    {
+      "label": "Mid Gain",
+      "parameter": 10
+    },
+    {
+      "label": "Output",
+      "parameter": 0
+    }
+  ],
+  "shortName": "EQ-4",
+  "uid": "DEQ4",
+  "url": "https://github.com/DEeoeno/eq-4",
+  "version": "1.1.9"
+}
